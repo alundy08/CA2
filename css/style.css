@@ -104,6 +104,18 @@ legend {
 }
 
 
+/* HINT TEXT */
+
+.form-row .hint {
+    grid-column: 2;
+    margin: 5px 0 0;
+    color: #52677B;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+
 /* ATTENDANCE TYPE */
 
 .attendance-type .form-row {
