@@ -30,17 +30,30 @@
     <fieldset>
     <legend>Attendance Type</legend>
 
-    <div class="form-row">
+    
+<div class="form-row">
 
-    <label>How will you attend the conference?</label>
+    <p class="attendance-question">
+        How will you attend the conference?
+    </p>
 
-    <input type="radio" id="physical" name="attendance" value="Physical">
-    <label for="physical">Physical</label>
+    <div class="attendance-options">
 
-    <input type="radio" id="virtual" name="attendance" value="Virtual">
-    <label for="virtual">Virtual</label>
+        <label for="physical">
+            <input type="radio" id="physical"
+                   name="attendance" value="Physical">
+            Physical
+        </label>
+
+        <label for="virtual">
+            <input type="radio" id="virtual"
+                   name="attendance" value="Virtual">
+            Virtual
+        </label>
 
     </div>
+
+</div>
 
     </fieldset>
 
