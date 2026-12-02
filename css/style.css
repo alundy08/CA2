@@ -114,32 +114,6 @@ legend {
     line-height: 1.5;
 }
 
-
-
-/* ATTENDANCE TYPE */
-
-.attendance-type .form-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.attendance-type .form-row > label:first-child {
-    flex-basis: 100%;
-}
-
-.attendance-type input[type="radio"] {
-    width: auto;
-    accent-color: var(--navy);
-}
-
-.attendance-type .form-row label:not(:first-child) {
-    font-weight: normal;
-}
-
-
-
 /* 8. ARRIVAL DETAILS */
 
 .arrival-details .form-row {
