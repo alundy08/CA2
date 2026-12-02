@@ -245,10 +245,19 @@ input[type="range"] {
 
 /* 11. INPUT FOCUS EFFECTS */
 
-input:focus {
+input:focus,
+select:focus,
+textarea:focus {
     outline: none;
     border-color: var(--dark-blue);
     box-shadow: 0 0 0 3px rgba(29, 66, 103, 0.12);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible{
+    outline: 3px solid #6D91B8;
+    outline-offset: 2px;
 }
 
 
