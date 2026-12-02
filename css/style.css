@@ -417,6 +417,7 @@ textarea:hover {
 
 
 
+
 /* ==========================================
    15. MOBILE RESPONSIVE DESIGN
    500px OR LESS
@@ -453,74 +454,51 @@ textarea:hover {
         font-size: 15px;
     }
 
-    /* Labels Above Inputs */
+    /* Form Rows */
 
     .form-row {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 7px;
     }
 
     .form-row > label[for] {
-        flex: none;
         width: 100%;
     }
 
     /* Attendance Type */
 
-    fieldset:nth-of-type(1) .form-row {
+    .attendance-type .form-row {
         gap: 8px;
-    }
-
-    fieldset:nth-of-type(1) .form-row > label:first-child {
-        flex-basis: 100%;
     }
 
     /* Arrival Details */
 
-    fieldset:nth-of-type(2) .form-row {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
+    .arrival-details .form-row {
+        grid-template-columns: 1fr;
         gap: 7px;
         margin-bottom: 15px;
     }
 
-    fieldset:nth-of-type(2) .form-row label {
-        flex: none;
-    }
-
-    input[type="date"],
-    input[type="time"] {
+    .arrival-details input[type="date"],
+    .arrival-details input[type="time"] {
         max-width: 100%;
     }
 
     /* Talk Options */
 
-    .options {
+    .talk-selection .options {
         grid-template-columns: 1fr;
     }
 
     /* Previous Experience */
 
-    fieldset:nth-of-type(4) {
+    .previous-experience {
         grid-template-columns: 1fr;
     }
 
-    fieldset:nth-of-type(4) .form-row {
+    .previous-experience .form-row {
         grid-template-columns: 1fr;
         gap: 5px;
-    }
-
-    /* Navigation Buttons */
-
-    .form-buttons {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .form-buttons .back-button,
-    .form-buttons button {
-        width: 100%;
     }
 
 }
