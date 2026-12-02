@@ -93,8 +93,8 @@ legend {
 .form-row {
     display: grid;
     grid-template-columns: 200px 1fr;
-    align-items: flex-start;
-    gap: 15px;
+    align-items: start;
+    gap: 12px;
     margin-bottom: 18px;
 }
 
