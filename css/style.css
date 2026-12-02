@@ -98,8 +98,7 @@ legend {
     margin-bottom: 18px;
 }
 
-.form-row > label[for] {
-    flex: 0 0 220px;
+.form-row label {
     color: var(--navy);
     font-weight: 600;
 }
