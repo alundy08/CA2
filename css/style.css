@@ -158,24 +158,21 @@ input[type="radio"] {
 
 /* 8. ARRIVAL DETAILS */
 
-fieldset:nth-of-type(2) .form-row {
-    display: inline-flex;
-    flex-direction: row;
-    align-items: flex-start;
-    width: 48%;
+.arrival-details .form-row {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    align-items: start;
     gap: 12px;
-    vertical-align: top;
-    margin-bottom: 0;
+    margin-bottom: 12px;
 }
 
-fieldset:nth-of-type(2) .form-row label {
-    flex: 0 0 130px;
+.arrival-details .form-row label {
     color: var(--navy);
     font-weight: bold;
 }
 
-input[type="date"],
-input[type="time"] {
+.arrival-details input[type="date"],
+.arrival-details input[type="time"] {
     width: 100%;
     max-width: 220px;
     padding: 10px;
@@ -186,6 +183,7 @@ input[type="time"] {
     font-family: Arial, sans-serif;
     font-size: 14px;
 }
+
 
 
 /* 9. SELECT YOUR TALKS - CSS GRID */
