@@ -91,7 +91,8 @@ legend {
 /* 6. FORM ROWS - FLEXBOX */
 
 .form-row {
-    display: flex;
+    display: grid;
+    grid-template-columns: 200px 1fr;
     align-items: flex-start;
     gap: 15px;
     margin-bottom: 18px;
