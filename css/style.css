@@ -188,13 +188,13 @@ input[type="radio"] {
 
 /* 9. SELECT YOUR TALKS - CSS GRID */
 
-.options {
+.talk-selection .options {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
 }
 
-.options label {
+.talk-selection .options label {
     display: flex;
     align-items: center;
     gap: 9px;
@@ -211,13 +211,13 @@ input[type="radio"] {
                 transform 0.3s ease;
 }
 
-.options label:hover {
+.talk-selection .options label:hover {
     background-color: var(--light-blue);
     border-color: var(--dark-blue);
     transform: translateY(-2px);
 }
 
-.options input[type="checkbox"] {
+.talk-selection .options input[type="checkbox"] {
     accent-color: var(--dark-blue);
     width: 17px;
     height: 17px;
@@ -225,7 +225,7 @@ input[type="radio"] {
     cursor: pointer;
 }
 
-.options label:focus-within {
+.talk-selection .options label:focus-within {
     background-color: var(--light-blue);
     border-color: var(--dark-blue);
 }
