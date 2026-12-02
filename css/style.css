@@ -233,18 +233,18 @@ input[type="radio"] {
 
 /* 10. PREVIOUS EXPERIENCE - CSS GRID */
 
-fieldset:nth-of-type(4) {
+.previous-experience {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 35px;
     row-gap: 16px;
 }
 
-fieldset:nth-of-type(4) legend {
+.previous-experience legend {
     grid-column: 1 / -1;
 }
 
-fieldset:nth-of-type(4) .form-row {
+.previous-experience .form-row {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(100px, 1fr);
     align-items: start;
@@ -252,13 +252,13 @@ fieldset:nth-of-type(4) .form-row {
     margin: 0;
 }
 
-fieldset:nth-of-type(4) .form-row label {
+.previous-experience .form-row label {
     color: var(--navy);
     font-size: 13px;
     font-weight: 600;
 }
 
-input[type="range"] {
+.previous-experience input[type="range"] {
     width: 100%;
     accent-color: var(--dark-blue);
     cursor: pointer;
