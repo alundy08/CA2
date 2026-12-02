@@ -261,6 +261,14 @@ textarea:focus-visible{
 }
 
 
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: #6B7A89;
+}
+
+
+
 /* 12. BACK AND CONTINUE BUTTONS */
 
 .form-buttons {
