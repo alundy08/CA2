@@ -276,6 +276,12 @@ textarea:hover {
     margin-top: 25px;
 }
 
+/* First page - Continue button only */
+
+.form-buttons.continue-only {
+    justify-content: flex-end;
+}
+
 /* Back Button */
 
 .back-button {
