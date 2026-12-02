@@ -267,6 +267,10 @@ textarea:hover {
     border-color: #6B7A89;
 }
 
+::placeholder{
+    color: #8a96a8;
+}
+
 
 
 /* 12. BACK AND CONTINUE BUTTONS */
