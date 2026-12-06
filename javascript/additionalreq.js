@@ -35,3 +35,17 @@ function validateDietary() {
     clearError("dietary");
     return true;
 }
+
+//Validate other dietary requirements
+function validateOtherDietary() {
+    const dietaryValue = document.getElementById("dietary").value;
+    const other = document.getElementById("otherDietary").value.trim();
+
+    if (dietaryValue === "other" && other === "") {
+        showError("otherDietary", "Please specify your dietary requirements.");
+        return false;
+    }
+    clearError("otherDietary");
+    return true;
+}
+
