@@ -16,3 +16,16 @@ function clearError(fieldId) {
     errorText.textContent = "";
     field.classList.remove("invalid");
 }
+
+//Validate first name
+function validateFirstName() {
+    const value = document.getElementById("firstName").value.trim();
+
+    if (value === "") {
+        showError("firstName", "Enter your first name.");
+        return false;
+    }
+
+    clearError("firstName");
+    return true;
+}  
