@@ -111,3 +111,22 @@ function validateDateOfBirth() {
     clearError("dob");
     return true;
 }
+
+//Validate personal website
+function validateWebsite() {
+    const value = document.getElementById("website").value.trim();
+    const urlPattern = /^https?:\/\/[^\s.]+\.[^\s]{2,}$/;
+
+    if (value === "") {
+        clearError("website");
+        return true;
+    }
+
+    if (!urlPattern.test(value)) {
+        showError("website", "Start the address with https://");
+        return false;
+    }
+
+    clearError("website");
+    return true;
+}
