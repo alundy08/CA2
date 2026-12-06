@@ -520,3 +520,14 @@ textarea:hover {
 .submission-container .back-button {
     margin-top: 10px;
 }
+
+/* 17. ERROR MESSAGES */
+.error {
+    color: #d64545;
+    font-size: 0.85rem;
+}
+
+input.invalid {
+    border-color: #d64545;
+    background-color: #fff5f5;
+}
