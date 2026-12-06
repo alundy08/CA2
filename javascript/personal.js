@@ -4,20 +4,6 @@ console.log ("personal.js is connected!");
 const form = document.getElementById("personal-form");
 let submittedOnce = false;
 
-function showError(fieldId, message) {
-    const field = document.getElementById(fieldId);
-    const errorText = document.getElementById(fieldId + "Error");
-    errorText.textContent = message;
-    field.classList.add("invalid");
-}
-
-function clearError(fieldId) {
-    const field = document.getElementById(fieldId);
-    const errorText = document.getElementById(fieldId + "Error");
-    errorText.textContent = "";
-    field.classList.remove("invalid");
-}
-
 //Validate first name
 function validateFirstName() {
     const value = document.getElementById("firstName").value.trim();
