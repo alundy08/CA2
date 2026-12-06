@@ -21,6 +21,31 @@ document.getElementById("arrivalTime").value = sessionStorage.getItem("arrivalTi
 document.getElementById("talks").value = sessionStorage.getItem("talks");
 document.getElementById("experience").value = sessionStorage.getItem("experience");
 
+//Display saved additional requirements
+document.getElementById("passportNumber").value = sessionStorage.getItem("passportNumber");
+document.getElementById("dietaryRequirements").value = sessionStorage.getItem("dietaryRequirements");
+document.getElementById("otherDietary").value = sessionStorage.getItem("otherDietary");
+document.getElementById("accessibility").value = sessionStorage.getItem("accessibility");
+document.getElementById("comments").value = sessionStorage.getItem("comments");
+document.getElementById("badgeColour").value = sessionStorage.getItem("badgeColour");
+
+//Display Not Selected for empty optional fields
+if (document.getElementById("website").value === "") {
+    document.getElementById("website").value = "Not Selected";
+}
+
+if (document.getElementById("otherDietary").value === "") {
+    document.getElementById("otherDietary").value = "Not Selected";
+}
+
+if (document.getElementById("accessibility").value === "") {
+    document.getElementById("accessibility").value = "Not Selected";
+}
+
+if (document.getElementById("comments").value === "") {
+    document.getElementById("comments").value = "Not Selected";
+}
+
 //Validate confirmation of information
 function validateConfirmInformation() {
     const confirm = document.getElementById("confirmInformation");
