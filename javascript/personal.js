@@ -152,6 +152,14 @@ form.addEventListener("submit", function(event) {
 
     if (!validateForm()) {
         event.preventDefault();
+    } else {
+        sessionStorage.setItem("firstName", document.getElementById("firstName").value);
+        sessionStorage.setItem("surname", document.getElementById("surname").value);
+        sessionStorage.setItem("email", document.getElementById("email").value);
+        sessionStorage.setItem("telephone", document.getElementById("phone").value);
+        sessionStorage.setItem("dateOfBirth", document.getElementById("dob").value);
+        sessionStorage.setItem("website", document.getElementById("website").value);
+        sessionStorage.setItem("nationality", document.getElementById("nationality").value);
     }
 });
 
