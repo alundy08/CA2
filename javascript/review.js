@@ -55,6 +55,13 @@ if (document.getElementById("comments").value === "") {
     document.getElementById("comments").value = "Not Selected";
 }
 
+//Hide physical attendee requirements for virtual attendees
+if (sessionStorage.getItem("attendance") === "Virtual") {
+    document.getElementById("additionalDetails").hidden = true;
+    document.getElementById("additionalDetails").disabled = true;
+    document.getElementById("backButton").href = "attendancereg.html";
+}
+
 //Validate confirmation of information
 function validateConfirmInformation() {
     const confirm = document.getElementById("confirmInformation");

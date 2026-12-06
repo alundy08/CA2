@@ -137,10 +137,12 @@ form.addEventListener("submit", function(event) {
         const physical = document.getElementById("physical");
 
         if (physical.checked) {
+            form.action = "additionalreq.html";
             sessionStorage.setItem("attendance", "Physical");
             sessionStorage.setItem("arrivalDate", document.getElementById("arrivalDate").value);
             sessionStorage.setItem("arrivalTime", document.getElementById("arrivalTime").value);
         } else {
+            form.action = "review.html";
             sessionStorage.setItem("attendance", "Virtual");
             sessionStorage.setItem("arrivalDate", "Not Selected");
             sessionStorage.setItem("arrivalTime", "Not Selected");
