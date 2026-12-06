@@ -71,6 +71,19 @@ function validateArrivalTime() {
     return true;
 }
 
+//Validate selected talks
+function validateTalks() {
+    const ticked = document.querySelectorAll('input[name="talks"]:checked');
+    const errorText = document.getElementById("talksError");
+
+    if (ticked.length === 0) {
+        errorText.textContent = "Please select at least one talk.";
+        return false;
+    }
+
+    errorText.textContent = "";
+    return true;
+}
 
 //Validate all form fields
 function validateForm() {
@@ -88,8 +101,11 @@ function validateForm() {
         isValid = false;
     }
 
-    return isValid;
+    if (!validateTalks()) {
+        isValid = false;
+    }
 
+    return isValid;
 }
 
 //Store selected talks
