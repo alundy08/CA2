@@ -42,3 +42,22 @@ function validateSurname() {
     clearError("surname");
     return true;
 }  
+
+//Validate email
+function validateEmail() {
+    const value = document.getElementById("email").value.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (value === "") {
+        showError("email", "Enter your email address.");
+        return false;
+    }
+
+    if (!emailPattern.test(value)) {
+        showError("email", "Enter a valid email like name@example.com.");
+        return false;
+    }
+
+    clearError("email");
+    return true;
+}  
