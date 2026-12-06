@@ -84,7 +84,7 @@ function validatePhoneNumber() {
 //Calculate the attendee's age
 function calculateAge(dateText) {
     const parts = dateText.split("-");
-    const today = newDate();
+    const today = new Date();
     let age = today.getFullYear() - parts[0];
     const birthday = new Date(today.getFullYear(), parts[1] - 1, parts[2]);
 
