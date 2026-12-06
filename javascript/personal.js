@@ -2,6 +2,7 @@
 console.log ("personal.js is connected!");
 
 const form = document.getElementById("personal-form");
+let submittedOnce = false;
 
 function showError(fieldId, message) {
     const field = document.getElementById(fieldId);
@@ -143,3 +144,38 @@ function validateNationality() {
     clearError("nationality");
     return true;
 }
+
+//Validate the entire form
+function validateForm() {
+    let isValid = true;
+
+    if (!validateFirstName()) isValid = false;
+    if (!validateSurname()) isValid = false;
+    if (!validateEmail()) isValid = false;
+    if (!validatePhoneNumber()) isValid = false;
+    if (!validateDateOfBirth()) isValid = false;
+    if (!validateWebsite()) isValid = false;
+    if (!validateNationality()) isValid = false;
+
+    return isValid;
+}
+
+//Validate when Continue button is pressed
+form.addEventListener("submit", function(event) {
+    submittedOnce = true;
+
+    if (!validateForm()) {
+        event.preventDefault();
+    }
+});
+
+//Revalidate after the first submission
+function revalidate() {
+    if (submittedOnce) {
+        validateForm();
+    }
+}
+
+
+form.addEventListener("input", revalidate);
+form.addEventListener("change", revalidate);
