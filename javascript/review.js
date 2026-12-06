@@ -5,6 +5,15 @@ const form = document.getElementById("review-form");
 
 let submittedOnce = false;
 
+//Display saved personal information
+document.getElementById("firstName").value = sessionStorage.getItem("firstName");
+document.getElementById("surname").value = sessionStorage.getItem("surname");
+document.getElementById("email").value = sessionStorage.getItem("email");
+document.getElementById("telephone").value = sessionStorage.getItem("telephone");
+document.getElementById("dateOfBirth").value = sessionStorage.getItem("dateOfBirth");
+document.getElementById("website").value = sessionStorage.getItem("website");
+document.getElementById("nationality").value = sessionStorage.getItem("nationality");
+
 //Validate confirmation of information
 function validateConfirmInformation() {
     const confirm = document.getElementById("confirmInformation");
