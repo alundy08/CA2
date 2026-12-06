@@ -14,7 +14,11 @@ function validatePassport() {
         return false;
     } 
 
+    if (!/^[A-Za-z0-9]{6,20}$/.test(value)) {
+        showError("passport", "Enter a passport number containing 6 to 20 letters or numbers.");
+        return false;
+    }
+
     clearError("passport");
     return true;
 }
-
