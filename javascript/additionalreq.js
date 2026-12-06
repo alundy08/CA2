@@ -49,3 +49,21 @@ function validateOtherDietary() {
     return true;
 }
 
+//Validate all form fields
+function validateForm() {
+    let isValid = true;
+
+    if (!validatePassport()) {
+        isValid = false;
+    }
+
+    if (!validateDietary()) {
+        isValid = false;
+    }
+
+    if (!validateOtherDietary()) {
+        isValid = false;
+    }
+
+    return isValid;
+}
