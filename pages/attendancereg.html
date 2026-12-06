@@ -8,6 +8,8 @@
 
     <title>Attendance Registration</title>
 
+    <script src="../javascript/validation.js" defer></script>
+    <script src="../javascript/attendancereg.js" defer></script>
     <link rel="stylesheet" href="../css/style.css">
 
 </head>
@@ -22,7 +24,7 @@
 
 <p>Please select your attendance preferences for the conference.</p>
 
-<form action="additionalreq.html" method="get" novalidate>
+<form id="attendance-form" action="additionalreq.html" method="get" novalidate>
 
                
 
@@ -52,7 +54,7 @@
         </label>
 
     </div>
-    <p class=""error" id="attendanceError"></p>
+    <p class="error" id="attendanceError"></p>
 </div>
 
     </fieldset>
