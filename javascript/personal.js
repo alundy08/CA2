@@ -130,3 +130,16 @@ function validateWebsite() {
     clearError("website");
     return true;
 }
+
+//Validate nationality
+function validateNationality() {
+    const value = document.getElementById("nationality").value;
+
+    if (value === "") {
+        showError("nationality", "Select your nationality.");
+        return false;
+    }
+
+    clearError("nationality");
+    return true;
+}
