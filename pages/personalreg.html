@@ -44,6 +44,7 @@
         <label for="email">Email Address</label>
         <input type="email" id="email" name="email"
                placeholder="name@example.com">
+               <p class="error" id="emailError"></p>
     </div>
 
     <div class="form-row">
@@ -53,6 +54,7 @@
         <input type="tel" id="telephone" name="telephone"
                placeholder="+44 7700 900123"
                autocomplete="tel">
+               <p class="error" id="telephoneError"></p>
         <p class="hint">
             Please enter your telephone number with your country code, e.g. +44 or +353.
         </p>
@@ -65,12 +67,14 @@
     <div class="form-row">
         <label for="dob">Date of Birth</label>
         <input type="date" id="dob" name="dob">
+        <p class="error" id="dobError"></p>
     </div>
 
     <div class="form-row">
         <label for="website">Personal/Portfolio Website (Optional)</label>
         <input type="url" id="website" name="website"
                placeholder="https://example.com">
+        <p class="error" id="websiteError"></p>
     </div>
 
     <div class="form-row">
@@ -87,6 +91,7 @@
             <option value="spanish">Spanish</option>
             <option value="other">Other</option>
         </select>
+        <p class="error" id="nationalityError"></p>
     </div>
 </fieldset>
 
