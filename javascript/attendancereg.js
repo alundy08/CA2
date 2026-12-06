@@ -5,6 +5,15 @@ const form = document.getElementById("attendance-form");
 
 let submittedOnce = false;
 
+//Display arrival details if physical attendees
+function updateArrivalDetails() {
+    const physical = document.getElementById("physical");
+    const arrivalDetails = document.getElementById("arrivalDetails");
+
+    arrivalDetails.hidden = !physical.checked;
+    arrivalDetails.disabled = !physical.checked;
+}
+
 //Validate attendance type
 function validateAttendance() {
     const physical = document.getElementById("physical");
@@ -98,3 +107,9 @@ form.addEventListener("change", function () {
         validateForm();
     }
 });
+
+//Update arrival details when attendance type changes
+form.addEventListener("change", updateArrivalDetails);
+
+//Set intial visibility
+updateArrivalDetails();
