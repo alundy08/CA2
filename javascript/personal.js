@@ -29,3 +29,16 @@ function validateFirstName() {
     clearError("firstName");
     return true;
 }  
+
+//Validate last name
+function validateSurname() {
+    const value = document.getElementById("surname").value.trim();
+
+    if (value === "") {
+        showError("surname", "Enter your surname.");
+        return false;
+    }
+
+    clearError("surname");
+    return true;
+}  
