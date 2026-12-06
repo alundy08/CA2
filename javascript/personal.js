@@ -61,3 +61,21 @@ function validateEmail() {
     clearError("email");
     return true;
 }  
+
+//Validate phone number
+function validatePhoneNumber() {
+    const phone = document.getElementById("phone").value.replace(/[\s-]/g, ""); // Remove spaces and dashes
+
+    if (phone === "") {
+        showError("phone", "Enter your phone number.");
+        return false;
+    }
+
+    if (!/^\+[1-9]\d{7,14}$/.test(phone)) {
+        showError("phone", "Enter a valid phone number starting with + and your country code.");
+        return false;
+    }
+
+    clearError("phone");
+    return true;
+}  
