@@ -29,6 +29,15 @@ document.getElementById("accessibility").value = sessionStorage.getItem("accessi
 document.getElementById("comments").value = sessionStorage.getItem("comments");
 document.getElementById("badgeColour").value = sessionStorage.getItem("badgeColour");
 
+//Display saved attendance badge photo
+const savedPhoto = sessionStorage.getItem("photo");
+
+if (savedPhoto) {
+    document.getElementById("photo").src = savedPhoto;
+    document.getElementById("photo").hidden = false;
+    document.getElementById("photoText").hidden = true;
+}
+
 //Display Not Selected for empty optional fields
 if (document.getElementById("website").value === "") {
     document.getElementById("website").value = "Not Selected";

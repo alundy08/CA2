@@ -130,3 +130,21 @@ form.addEventListener("change", function () {
         validateForm();
     }
 });
+
+//Store attendance badge photo
+//Ref: Week 12, slide 10
+function storePhoto() {
+    sessionStorage.removeItem("photo");
+
+    if (photoInput.files.length > 0 && validatePhoto()) {
+        const reader = new FileReader();
+
+        reader.addEventListener("load", function () {
+            sessionStorage.setItem("photo", reader.result);
+        });
+
+        reader.readAsDataURL(photoInput.files[0]);
+    }
+}
+
+photoInput.addEventListener("change", storePhoto);
