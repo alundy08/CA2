@@ -14,6 +14,13 @@ document.getElementById("dateOfBirth").value = sessionStorage.getItem("dateOfBir
 document.getElementById("website").value = sessionStorage.getItem("website");
 document.getElementById("nationality").value = sessionStorage.getItem("nationality");
 
+//Display saved attendance information
+document.getElementById("attendance").value = sessionStorage.getItem("attendance");
+document.getElementById("arrivalDate").value = sessionStorage.getItem("arrivalDate");
+document.getElementById("arrivalTime").value = sessionStorage.getItem("arrivalTime");
+document.getElementById("talks").value = sessionStorage.getItem("talks");
+document.getElementById("experience").value = sessionStorage.getItem("experience");
+
 //Validate confirmation of information
 function validateConfirmInformation() {
     const confirm = document.getElementById("confirmInformation");

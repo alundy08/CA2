@@ -92,12 +92,59 @@ function validateForm() {
 
 }
 
+//Store selected talks
+function storeTalks() {
+    const ticked = document.querySelectorAll('input[name="talks"]:checked');
+    let selectedTalks = "";
+
+    for (const box of ticked) {
+        selectedTalks = selectedTalks + box.value + "\n";
+    }
+
+    if (ticked.length === 0) {
+        selectedTalks = "Not Selected";
+    }
+
+    sessionStorage.setItem("talks", selectedTalks);
+}
+
+//Store previous experience
+function storeExperience() {
+    let experience = "";
+
+    experience = experience + "Web Development: " + document.getElementById("webExperience").value + "/10\n";
+    experience = experience + "Mobile Application Development: " + document.getElementById("mobileExperience").value + "/10\n";
+    experience = experience + "Artificial Intelligence: " + document.getElementById("aiExperience").value + "/10\n";
+    experience = experience + "Cybersecurity: " + document.getElementById("cyberExperience").value + "/10\n";
+    experience = experience + "Computer Games Development: " + document.getElementById("gamesExperience").value + "/10\n";
+    experience = experience + "Data Science: " + document.getElementById("dataExperience").value + "/10\n";
+    experience = experience + "Cloud Computing: " + document.getElementById("cloudExperience").value + "/10\n";
+    experience = experience + "Internet of Things: " + document.getElementById("iotExperience").value + "/10";
+
+    sessionStorage.setItem("experience", experience);
+}
+
 //Validate when Continue is pressed
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", function(event) {
     submittedOnce = true;
 
     if (!validateForm()) {
         event.preventDefault();
+    } else {
+        storeTalks();
+        storeExperience();
+
+        const physical = document.getElementById("physical");
+
+        if (physical.checked) {
+            sessionStorage.setItem("attendance", "Physical");
+            sessionStorage.setItem("arrivalDate", document.getElementById("arrivalDate").value);
+            sessionStorage.setItem("arrivalTime", document.getElementById("arrivalTime").value);
+        } else {
+            sessionStorage.setItem("attendance", "Virtual");
+            sessionStorage.setItem("arrivalDate", "Not Selected");
+            sessionStorage.setItem("arrivalTime", "Not Selected");
+        }
     }
 });
 
