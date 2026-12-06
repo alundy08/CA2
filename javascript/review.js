@@ -18,6 +18,8 @@ document.getElementById("nationality").value = sessionStorage.getItem("nationali
 document.getElementById("attendance").value = sessionStorage.getItem("attendance");
 document.getElementById("arrivalDate").value = sessionStorage.getItem("arrivalDate");
 document.getElementById("arrivalTime").value = sessionStorage.getItem("arrivalTime");
+document.getElementById("talks").value = sessionStorage.getItem("talks");
+document.getElementById("experience").value = sessionStorage.getItem("experience");
 
 //Validate confirmation of information
 function validateConfirmInformation() {
