@@ -5,6 +5,11 @@ const form = document.getElementById("additional-form");
 
 let submittedOnce = false;
 
+//Photo validation (Ref: Week 12, slides 6-8)
+const photoInput = document.getElementById("photo");
+const imageType = /^image\//;
+const maxBytes = 5 * 1024 * 1024; // 5 MB
+
 //Validate passport number
 function validatePassport() {
     const value = document.getElementById("passport").value.trim();
@@ -20,6 +25,29 @@ function validatePassport() {
     }
 
     clearError("passport");
+    return true;
+}
+
+//Validate attendance badge photo
+function validatePhoto() {
+    if (photoInput.files.length === 0) {
+        clearError("photo");
+        return true; // Photo is optional
+    }
+
+    const file = photoInput.files[0];
+
+    if (!imageType.test(file.type)) {
+        showError("photo", "Please choose an image file.).");
+        return false;
+    }
+
+    if (file.size > maxBytes) {
+        showError("photo", "Photo must be no larger than 5 MB.");
+        return false;
+    }
+
+    clearError("photo");
     return true;
 }
 
@@ -57,6 +85,10 @@ function validateForm() {
         isValid = false;
     }
 
+    if (!validatePhoto()) {
+        isValid = false;
+    }
+
     if (!validateDietary()) {
         isValid = false;
     }
@@ -64,6 +96,7 @@ function validateForm() {
     if (!validateOtherDietary()) {
         isValid = false;
     }
+
 
     return isValid;
 }
