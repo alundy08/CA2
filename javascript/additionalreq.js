@@ -76,3 +76,11 @@ form.addEventListener("submit", function (event) {
         event.preventDefault();
     }
 });
+
+//Revalidate when the user types
+form.addEventListener("change", function () {
+    if (submittedOnce) {
+        validateForm();
+    }
+});
+
