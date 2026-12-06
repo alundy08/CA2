@@ -525,6 +525,8 @@ textarea:hover {
 .error {
     color: #d64545;
     font-size: 0.85rem;
+    grid-column: 2;
+    margin: 5px 0 0;
 }
 
 input.invalid {
