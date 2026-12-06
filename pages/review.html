@@ -24,7 +24,7 @@
 
    <p>Please review your details before submitting your registration.</p>
 
-  <form action="submissions.html" method="get" novalidate>
+  <form id="review-form" action="submissions.html" method="get" novalidate>
 
             
 
@@ -150,6 +150,7 @@
            <input type="checkbox" id="confirmInformation" name="confirmInformation" value="Yes">
             I confirm that the information provided is accurate.
         </label>
+        <p class="error" id="confirmInformationError"></p>
     </div>
 
     <div class="form-row">
@@ -157,6 +158,7 @@
         <input type="checkbox" id="acceptTerms" name="acceptTerms" value="Yes">
          I accept the conference registration terms and conditions.
         </label>
+        <p class="error" id="acceptTermsError"></p>
     </div>
 
      <div class="form-row">
