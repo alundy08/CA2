@@ -22,3 +22,16 @@ function validatePassport() {
     clearError("passport");
     return true;
 }
+
+//Validate dietary requirements
+function validateDietary() {
+    const value = document.getElementById("dietary").value;
+
+    if (value === "") {
+        showError("dietary", "Select your dietary requirements.");
+        return false;
+    }
+
+    clearError("dietary");
+    return true;
+}
