@@ -33,6 +33,7 @@
                         <input type="text" id="passport" name="passport"
                                placeholder="Enter your passport number"
                                maxlength="20">
+                               <p class="error" id="passportError"></p>
                     </div>
                     <br>
 
@@ -46,6 +47,7 @@
                             Upload a photo for your conference badge.
                             Image files only, maximum size 5 MB.
                         </p>
+                        <p class="error" id="photoError"></p>
                     </div>
                     <br>
 
@@ -61,6 +63,7 @@
                             <option value="glutenfree">Gluten-free</option>
                             <option value="other">Other</option>
                         </select>
+                        <p class="error" id="dietaryError"></p>
                     </div>
                     <br>
 
@@ -71,6 +74,7 @@
                         <input type="text" id="otherDietary"
                                name="otherDietary"
                                placeholder="Please specify your dietary requirements">
+                        <p class="error" id="otherDietaryError"></p>
                     </div>
                     <br>
 
