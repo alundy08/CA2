@@ -67,3 +67,12 @@ function validateForm() {
 
     return isValid;
 }
+
+//Validate the form when Continue is pressed
+form.addEventListener("submit", function (event) {
+    submittedOnce = true;
+
+    if (!validateForm()) {
+        event.preventDefault();
+    }
+});
