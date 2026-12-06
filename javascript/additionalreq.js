@@ -107,6 +107,13 @@ form.addEventListener("submit", function (event) {
 
     if (!validateForm()) {
         event.preventDefault();
+    } else {
+        sessionStorage.setItem("passportNumber", document.getElementById("passport").value);
+        sessionStorage.setItem("dietaryRequirements", document.getElementById("dietary").value);
+        sessionStorage.setItem("otherDietary", document.getElementById("otherDietary").value);
+        sessionStorage.setItem("accessibility", document.getElementById("accessibility").value);
+        sessionStorage.setItem("comments", document.getElementById("comments").value);
+        sessionStorage.setItem("badgeColour", document.getElementById("badgeColour").value);
     }
 });
 
