@@ -5,6 +5,11 @@ const form = document.getElementById("review-form");
 
 let submittedOnce = false;
 
+//Get confirmation dialog and buttons
+const confirmBox = document.getElementById("confirmBox");
+const yesButton = document.getElementById("yesButton");
+const noButton = document.getElementById("noButton");
+
 //Display saved personal information
 document.getElementById("firstName").value = sessionStorage.getItem("firstName");
 document.getElementById("surname").value = sessionStorage.getItem("surname");
@@ -105,12 +110,24 @@ function validateForm() {
 
 //Validate when Submit Registration is pressed
 form.addEventListener("submit", function (event) {
+    event.preventDefault();
     submittedOnce = true;
 
-    if (!validateForm()) {
-        event.preventDefault();
+    if (validateForm()) {
+        confirmBox.showModal();
     }
 });
+
+function closeConfirm() {
+    confirmBox.close();
+}
+
+function sendRegistration() {
+    form.submit();
+}
+
+yesButton.addEventListener("click", sendRegistration);
+noButton.addEventListener("click", closeConfirm);
 
 //Revalidate when the user changes a selection
 form.addEventListener("change", function () {
