@@ -178,3 +178,31 @@ form.addEventListener("change", updateArrivalDetails);
 
 //Set intial visibility
 updateArrivalDetails();
+
+//Update previous experience descriptions
+function updateLevel(sliderId, labelId) {
+    const value = Number(document.getElementById(sliderId).value);
+    const label = document.getElementById(labelId);
+
+    if (value <= 2) {
+        label.textContent = "Complete beginner";
+    } else if (value <= 5) {
+        label.textContent = "Some experience";
+    } else if (value <= 8) {
+        label.textContent = "Experienced";
+    } else {
+        label.textContent = "Very experienced";
+    }
+}
+
+//Update descriptions when sliders move
+form.addEventListener("input", function () {
+    updateLevel("webExperience", "webLevel");
+    updateLevel("mobileExperience", "mobileLevel");
+    updateLevel("aiExperience", "aiLevel");
+    updateLevel("cyberExperience", "cyberLevel");
+    updateLevel("gamesExperience", "gamesLevel");
+    updateLevel("dataExperience", "dataLevel");
+    updateLevel("cloudExperience", "cloudLevel");
+    updateLevel("iotExperience", "iotLevel");
+});
