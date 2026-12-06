@@ -19,11 +19,63 @@ function validateAttendance() {
     return true;
 }
 
+//Validate arrival date
+function validateArrivalDate() {
+    const physical = document.getElementById("physical");
+    const date = document.getElementById("arrivalDate").value;
+
+    if (!physical.checked) {
+        clearError("arrivalDate");
+        return true;
+    }
+
+    if (date === "") {
+        showError("arrivalDate", "Please select your arrival date.");
+        return false;
+    }
+
+    if (date < "2027-01-04" || date > "2027-01-08") {
+        showError("arrivalDate", "Arrival date must be between 4th and 8th January 2027.");
+        return false;
+    }
+
+    clearError("arrivalDate");
+    return true;
+}
+
+//Validate arrival time
+function validateArrivalTime() {
+    const physical = document.getElementById("physical");
+    const time = document.getElementById("arrivalTime").value;
+
+    if (!physical.checked) {
+        clearError("arrivalTime");
+        return true;
+    }
+
+    if (time === "") {
+        showError("arrivalTime", "Please select your arrival time.");
+        return false;
+    }
+
+    clearError("arrivalTime");
+    return true;
+}
+
+
 //Validate all form fields
 function validateForm() {
     let isValid = true;
 
     if (!validateAttendance()) {
+        isValid = false;
+    }
+
+    if (!validateArrivalDate()) {
+        isValid = false;
+    }
+
+    if (!validateArrivalTime()) {
         isValid = false;
     }
 
