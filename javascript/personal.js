@@ -79,3 +79,35 @@ function validatePhoneNumber() {
     clearError("phone");
     return true;
 }  
+
+//Calculate the attendee's age
+function calculateAge(dateText) {
+    const parts = dateText.split("-");
+    const today = newDate();
+    let age = today.getFullYear() - parts[0];
+    const birthday = new Date(today.getFullYear(), parts[1] - 1, parts[2]);
+
+    if (today < birthday) {
+        age = age - 1;
+    }
+
+    return age;
+}
+
+//Validate date of birth
+function validateDateOfBirth() {
+    const value = document.getElementById("dob").value;
+
+    if (value === "") {
+        showError("dob", "Enter your date of birth.");
+        return false;
+    }
+
+    if (calculateAge(value) < 18) {
+        showError("dob", "You must be at least 18 years old to register.");
+        return false;
+    }
+
+    clearError("dob");
+    return true;
+}
