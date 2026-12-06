@@ -38,7 +38,7 @@ function validatePhoto() {
     const file = photoInput.files[0];
 
     if (!imageType.test(file.type)) {
-        showError("photo", "Please choose an image file.).");
+        showError("photo", "Please choose an image file.");
         return false;
     }
 
@@ -111,9 +111,15 @@ form.addEventListener("submit", function (event) {
 });
 
 //Revalidate when the user types
-form.addEventListener("change", function () {
+form.addEventListener("input", function () {
     if (submittedOnce) {
         validateForm();
     }
 });
 
+//Revalidate when the user changes a selection
+form.addEventListener("change", function () {
+    if (submittedOnce) {
+        validateForm();
+    }
+});
