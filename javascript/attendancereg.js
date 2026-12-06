@@ -93,11 +93,23 @@ function validateForm() {
 }
 
 //Validate when Continue is pressed
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", function(event) {
     submittedOnce = true;
 
     if (!validateForm()) {
         event.preventDefault();
+    } else {
+        const physical = document.getElementById("physical");
+
+        if (physical.checked) {
+            sessionStorage.setItem("attendance", "Physical");
+            sessionStorage.setItem("arrivalDate", document.getElementById("arrivalDate").value);
+            sessionStorage.setItem("arrivalTime", document.getElementById("arrivalTime").value);
+        } else {
+            sessionStorage.setItem("attendance", "Virtual");
+            sessionStorage.setItem("arrivalDate", "Not Selected");
+            sessionStorage.setItem("arrivalTime", "Not Selected");
+        }
     }
 });
 
